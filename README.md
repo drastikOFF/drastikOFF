@@ -11,10 +11,6 @@
 ### 🗂️ > cd ./projects
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=1500&pause=600&color=A78BFA&center=true&vCenter=true&width=450&lines=%3E+loading+projects...;%5B%E2%96%88%E2%96%88%E2%96%91%E2%96%91%E2%96%91%E2%96%91%E2%96%91%E2%96%91%E2%96%91%E2%96%91%5D+20%25;%5B%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%91%E2%96%91%E2%96%91%E2%96%91%E2%96%91%5D+50%25;%5B%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%91%E2%96%91%5D+80%25;%5B%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%91%5D+99%25;%3E+access+granted.;%3E+1+project+found." />
-</p>
-
-<p align="center">
   <b>AppCord</b><br>
   <i>Show the apps you choose in your Discord activity. Windows, macOS, Linux.</i>
 </p>
