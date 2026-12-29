@@ -14,6 +14,15 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=1500&pause=600&color=A78BFA&center=true&vCenter=true&width=450&lines=%3E+loading+projects...;%5B%E2%96%88%E2%96%88%E2%96%91%E2%96%91%E2%96%91%E2%96%91%E2%96%91%E2%96%91%E2%96%91%E2%96%91%5D+20%25;%5B%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%91%E2%96%91%E2%96%91%E2%96%91%E2%96%91%5D+50%25;%5B%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%91%E2%96%91%5D+80%25;%5B%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%91%5D+99%25;%3E+access+denied.;%3E+coming+soon." />
 </p>
 
+<p align="center">
+  <b>AppCord</b><br>
+  <i>Show the apps you choose in your Discord activity. Windows, macOS, Linux.</i>
+</p>
+
+<p align="center">
+  <a href="https://github.com/drastikOFF/appcord"><img src="https://img.shields.io/badge/open-AppCord-0d1117?style=for-the-badge&labelColor=A78BFA&logo=github&logoColor=white" alt="Open the AppCord repository" /></a>
+</p>
+
 ---
 
 ### ⚙️ > ls ./tools
